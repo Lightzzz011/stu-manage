@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Student</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f6fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+    h2 {
+      color: #2f3640;
+    }
+    form {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input[type="text"], input[type="number"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #0097e6;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #007bb5;
+    }
+    a {
+      text-decoration: none;
+      color: #0097e6;
+    }
+  </style>
+</head>
+<body>
+    <center>
+  <h2>Add New Student</h2>
+  <form method="POST">
+    Name: <input type="text" name="name" required><br>
+    Roll No: <input type="text" name="roll" required><br>
+    Marks: <input type="number" name="marks" required><br>
+    <button type="submit">Save</button>
+  </form>
+  <br>
+  <a href="/">Back to Home</a>
+  </center>
+</body>
+</html>
